@@ -1,0 +1,449 @@
+.app {
+  min-height: 100vh;
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  gap: 28px;
+  padding: 32px;
+  color: #17211b;
+  background:
+    linear-gradient(180deg, rgba(255, 255, 255, 0.84), rgba(255, 255, 255, 0.94)),
+    url("https://images.unsplash.com/photo-1551958219-acbc608c6377?auto=format&fit=crop&w=2200&q=80")
+      center / cover fixed;
+}
+
+.header {
+  width: min(1440px, 100%);
+  margin: 0 auto;
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) auto;
+  gap: 24px;
+  align-items: end;
+}
+
+.header h1 {
+  max-width: 720px;
+  margin-top: 8px;
+  font-size: 44px;
+  line-height: 1.05;
+  font-weight: 760;
+}
+
+.scheduleLink {
+  display: inline-flex;
+  width: fit-content;
+  margin-bottom: 14px;
+  color: #345448;
+  font-size: 13px;
+  font-weight: 760;
+}
+
+.eyebrow {
+  color: #0b6b4f;
+  font-size: 13px;
+  font-weight: 780;
+  text-transform: uppercase;
+}
+
+.userPanel,
+.tournamentList,
+.detailPanel,
+.joinedPanel {
+  border: 1px solid rgba(23, 33, 27, 0.12);
+  border-radius: 8px;
+  background: rgba(255, 255, 255, 0.92);
+  box-shadow: 0 18px 50px rgba(18, 31, 24, 0.08);
+}
+
+.userPanel {
+  min-width: 240px;
+  display: grid;
+  gap: 4px;
+  padding: 16px;
+}
+
+.userPanel span {
+  font-weight: 740;
+}
+
+.userPanel strong,
+.userPanel small {
+  color: #536058;
+  font-size: 13px;
+}
+
+.layout {
+  width: min(1440px, 100%);
+  margin: 0 auto;
+  display: grid;
+  grid-template-columns: minmax(260px, 330px) minmax(0, 1fr) minmax(240px, 300px);
+  gap: 18px;
+  align-items: start;
+}
+
+.tournamentList,
+.joinedPanel {
+  padding: 18px;
+}
+
+.sectionHeading,
+.formHeader {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  margin-bottom: 16px;
+}
+
+.sectionHeading h2,
+.formHeader h2 {
+  font-size: 18px;
+  line-height: 1.2;
+}
+
+.sectionHeading span,
+.formHeader span {
+  border-radius: 999px;
+  padding: 5px 10px;
+  color: #0b6b4f;
+  background: #e8f6ef;
+  font-size: 12px;
+  font-weight: 760;
+}
+
+.listItems {
+  display: grid;
+  gap: 10px;
+}
+
+.tournamentButton {
+  width: 100%;
+  min-height: 118px;
+  display: grid;
+  gap: 8px;
+  padding: 14px;
+  border: 1px solid rgba(23, 33, 27, 0.12);
+  border-radius: 8px;
+  color: inherit;
+  background: #ffffff;
+  text-align: left;
+  cursor: pointer;
+}
+
+.tournamentButton:disabled {
+  cursor: not-allowed;
+  opacity: 0.48;
+}
+
+.selectedTournament {
+  border-color: #0b6b4f;
+  box-shadow: inset 4px 0 0 #0b6b4f;
+}
+
+.tournamentTopline,
+.statusRow {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+}
+
+.tournamentTopline strong {
+  font-size: 15px;
+}
+
+.tournamentTopline span,
+.statusRow em,
+.registeredPill {
+  border-radius: 999px;
+  padding: 4px 8px;
+  color: #2a473a;
+  background: #edf2ee;
+  font-size: 11px;
+  font-style: normal;
+  font-weight: 720;
+  white-space: nowrap;
+}
+
+.registeredPill {
+  color: #8a4b00;
+  background: #fff1d6;
+}
+
+.statusRow small,
+.tournamentButton > span:nth-child(2) {
+  color: #617068;
+  font-size: 12px;
+}
+
+.detailPanel {
+  display: grid;
+  gap: 16px;
+  padding: 22px;
+}
+
+.tournamentSummary {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(260px, 360px);
+  gap: 24px;
+  padding-bottom: 18px;
+  border-bottom: 1px solid rgba(23, 33, 27, 0.1);
+}
+
+.tournamentSummary h2 {
+  margin: 6px 0 10px;
+  font-size: 30px;
+  line-height: 1.14;
+}
+
+.tournamentSummary p,
+.emptyState {
+  color: #52625a;
+  line-height: 1.55;
+}
+
+.tournamentSummary dl {
+  display: grid;
+  gap: 12px;
+}
+
+.tournamentSummary div:has(> dt) {
+  padding: 12px;
+  border-radius: 8px;
+  background: #f7faf7;
+}
+
+.tournamentSummary dt {
+  margin-bottom: 4px;
+  color: #66736b;
+  font-size: 12px;
+  font-weight: 760;
+  text-transform: uppercase;
+}
+
+.tournamentSummary dd {
+  font-size: 14px;
+  font-weight: 680;
+}
+
+.successNotice {
+  display: grid;
+  gap: 4px;
+  padding: 14px;
+  border: 1px solid #bfe6d5;
+  border-radius: 8px;
+  color: #104b3a;
+  background: #ecfff6;
+}
+
+.successNotice span {
+  font-size: 14px;
+}
+
+.registrationForm {
+  display: grid;
+  gap: 16px;
+}
+
+.field,
+.fieldset {
+  display: grid;
+  gap: 8px;
+}
+
+.field span,
+.fieldset legend {
+  color: #3c4c44;
+  font-size: 13px;
+  font-weight: 760;
+}
+
+.field input {
+  width: 100%;
+  min-height: 44px;
+  border: 1px solid rgba(23, 33, 27, 0.16);
+  border-radius: 8px;
+  padding: 0 12px;
+  color: #17211b;
+  background: #f7faf7;
+  font: inherit;
+}
+
+.fieldset {
+  min-width: 0;
+  border: 0;
+  padding: 0;
+}
+
+.optionGrid {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 10px;
+}
+
+.checkOption,
+.segmentedControl label,
+.teamOption {
+  border: 1px solid rgba(23, 33, 27, 0.14);
+  border-radius: 8px;
+  background: #ffffff;
+  cursor: pointer;
+}
+
+.checkOption {
+  min-height: 44px;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding: 10px;
+  font-size: 13px;
+  font-weight: 650;
+}
+
+.segmentedControl {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 10px;
+}
+
+.segmentedControl label {
+  min-height: 46px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  padding: 10px;
+  font-weight: 720;
+}
+
+.teamGrid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 10px;
+}
+
+.teamOption {
+  min-height: 116px;
+  display: grid;
+  grid-template-columns: auto minmax(0, 1fr);
+  gap: 8px 10px;
+  padding: 12px;
+}
+
+.teamOption > span {
+  display: grid;
+  gap: 4px;
+}
+
+.teamOption small,
+.memberList {
+  color: #617068;
+  font-size: 12px;
+  line-height: 1.35;
+}
+
+.memberList {
+  grid-column: 2;
+}
+
+.selectedTeam,
+.checkOption:has(input:checked),
+.segmentedControl label:has(input:checked) {
+  border-color: #0b6b4f;
+  background: #eefaf4;
+}
+
+.submitButton {
+  min-height: 48px;
+  border: 0;
+  border-radius: 8px;
+  color: #ffffff;
+  background: #0b6b4f;
+  font: inherit;
+  font-weight: 780;
+  cursor: pointer;
+}
+
+.submitButton:disabled {
+  cursor: not-allowed;
+  opacity: 0.48;
+}
+
+.joinedPanel ul {
+  display: grid;
+  gap: 10px;
+  list-style: none;
+}
+
+.joinedPanel li {
+  display: grid;
+  gap: 5px;
+  padding: 12px;
+  border-radius: 8px;
+  background: #f7faf7;
+}
+
+.joinedPanel li span {
+  width: fit-content;
+  border-radius: 999px;
+  padding: 4px 8px;
+  color: #0b6b4f;
+  background: #e8f6ef;
+  font-size: 12px;
+  font-weight: 760;
+  text-transform: capitalize;
+}
+
+.joinedPanel li small {
+  color: #617068;
+}
+
+@media (max-width: 1120px) {
+  .layout {
+    grid-template-columns: minmax(260px, 330px) minmax(0, 1fr);
+  }
+
+  .joinedPanel {
+    grid-column: 1 / -1;
+  }
+
+  .joinedPanel ul {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 820px) {
+  .app {
+    padding: 20px;
+  }
+
+  .header,
+  .layout,
+  .tournamentSummary {
+    grid-template-columns: 1fr;
+  }
+
+  .header h1 {
+    font-size: 34px;
+  }
+
+  .optionGrid,
+  .teamGrid,
+  .joinedPanel ul {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 520px) {
+  .app {
+    padding: 14px;
+  }
+
+  .header h1 {
+    font-size: 28px;
+  }
+
+  .segmentedControl {
+    grid-template-columns: 1fr;
+  }
+}
